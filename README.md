@@ -17,6 +17,17 @@ Lernfahrt von Sitterdorf nach Bischofszell in Papis Cabrio. Mami bremst ohne Ped
 | `autos.js` | Cabrio, Autos, Traktor, Velo, Torte |
 | `ton.js` | Geräusche, alle im Browser erzeugt |
 
-Offen: Fahrlehrer Levi angleichen (braucht sein Ja und ein Foto), Verkehrsregeln von Levi prüfen lassen, Wert und Anzahl der Gutscheine.
+## Stand und nächste Schritte
+
+Stand 28.12.2026: Version 0.1.0 ist ein spielbares Muster. Roli: «wir arbeiten später dran weiter».
+
+- [ ] **Levis Ja und ein Foto von ihm**, dann bekommt der Fahrlehrer sein Gesicht. Bis dahin ist die Figur erfunden
+- [ ] Roli testet auf dem Handy: Lenken, Bremsen, Schwierigkeit
+- [ ] Levi prüft die Verkehrsregeln im Spiel
+- [ ] Levi bestimmt Wert, Anzahl und Ablaufdatum der Gutscheine
+- [ ] Erst nach Levis Zusage: Mail bestätigen, Code verschicken, ein Gutschein pro Person, Datenschutztext und Teilnahmebedingungen
+- [ ] Später: Einstieg in der GTB vor der Sittertal-Garage. Die Garage gehört Levis Vater und hat laut Roli nichts dagegen
+
+Private Vorschau für Roli: https://claude.ai/artifact/TYR2BzWNBzc35GpoVwAM8Y
 
 © 2026/27 Roli Geiger, programmierwerk.ch. Muster zur Ansicht, Verwendung nur nach Absprache.
