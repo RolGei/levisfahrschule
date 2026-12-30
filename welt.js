@@ -1,6 +1,6 @@
 // Strecke Sitterdorf–Bischofszell, frei gestaltet und stark verkürzt: Strasse, Kreisel, Dörfer, Schilder.
 import * as T from './three-0.160.1.js';
-import {leinwand,clamp,lerp,weich,zz} from './technik.js?v=0.1.1';
+import {leinwand,clamp,lerp,weich,zz} from './technik.js?v=0.1.2';
 const PI=Math.PI,std=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.88,...o});
 // Weg der eigenen Spur: Länge und Drehung (links positiv), jeden halben Meter tabelliert
 const KR=13,KB=12,KA=Math.acos((1.75+KB)/(KR+KB)),KL=Math.sqrt((KR+KB)**2-(1.75+KB)**2),grad=PI/180,AN=100;

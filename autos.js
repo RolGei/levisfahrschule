@@ -1,6 +1,6 @@
 // Fahrzeuge aus einem Netz mit Eckfarben: Papis Cabrio, Autos, Traktor, Velo. Vorn ist -z.
 import * as T from './three-0.160.1.js';
-import {leinwand} from './technik.js?v=0.1.1';
+import {leinwand} from './technik.js?v=0.1.2';
 const PI=Math.PI,mix=(a,b,t)=>a+(b-a)*t,KU=new T.SphereGeometry(1,18,12),ZY=new T.CylinderGeometry(1,1,1,24),WU=new T.BoxGeometry(1,1,1);
 const lack=new T.MeshStandardMaterial({vertexColors:true,roughness:.38,metalness:.05,side:2}),matt=new T.MeshStandardMaterial({vertexColors:true,roughness:.85,side:2}),glas=new T.MeshStandardMaterial({color:'#bfe0ea',roughness:.08,transparent:true,opacity:.28,side:2,depthWrite:false});
 function bau(){const p=[],n=[],c=[],v=new T.Vector3(),q=new T.Object3D(),N=new T.Matrix3();return {

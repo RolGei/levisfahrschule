@@ -1,12 +1,12 @@
 // © 2026/27 Roli Geiger, programmierwerk.ch. Muster zur Ansicht, Verwendung nur nach Absprache.
 // Mami bremst mit: Lernfahrt mit Familie, dann mit Fahrlehrer.
 import * as T from './three-0.160.1.js';
-import {figur,gehen,reden,sitzen,tragen,freuen} from './figuren.js?v=0.1.1';
-import {bild,clamp,lerp,weich,drehe,leinwand,zz} from './technik.js?v=0.1.1';
-import {welt,ort,weg,P,LIMIT,KREISELWEG} from './welt.js?v=0.1.1';
-import {cabrio,auto,traktor,velo,torte,SITZ,SITZH} from './autos.js?v=0.1.1';
-import {ton} from './ton.js?v=0.1.1';
-window.__build='0.1.1';
+import {figur,gehen,reden,sitzen,tragen,freuen} from './figuren.js?v=0.1.2';
+import {bild,clamp,lerp,weich,drehe,leinwand,zz} from './technik.js?v=0.1.2';
+import {welt,ort,weg,P,LIMIT,KREISELWEG} from './welt.js?v=0.1.2';
+import {cabrio,auto,traktor,velo,torte,SITZ,SITZH} from './autos.js?v=0.1.2';
+import {ton} from './ton.js?v=0.1.2';
+window.__build='0.1.2';
 const $=id=>document.getElementById(id),stage=$('stage'),overlay=$('overlay'),knopf=$('begin'),PI=Math.PI,GUTSCHEIN=80;
 // In der GTB läuft das Spiel später in einem Rahmen, wie die anderen kleinen Spiele
 const rahmen=/[?&]rahmen=1/.test(location.search)&&parent!==window,melde=q=>{if(rahmen)parent.postMessage({gtb:'spiel',spiel:'fahrschule',...q},location.origin);};
