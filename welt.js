@@ -1,6 +1,6 @@
 // Strecke Sitterdorf–Bischofszell, frei gestaltet und stark verkürzt: Strasse, Kreisel, Dörfer, Schilder.
 import * as T from './three-0.160.1.js';
-import {leinwand,clamp,lerp,weich,zz} from './technik.js?v=0.1.0';
+import {leinwand,clamp,lerp,weich,zz} from './technik.js?v=0.1.1';
 const PI=Math.PI,std=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.88,...o});
 // Weg der eigenen Spur: Länge und Drehung (links positiv), jeden halben Meter tabelliert
 const KR=13,KB=12,KA=Math.acos((1.75+KB)/(KR+KB)),KL=Math.sqrt((KR+KB)**2-(1.75+KB)**2),grad=PI/180,AN=100;
@@ -43,8 +43,8 @@ export function welt(szene){
  const ohne=[[P.rechts-6.5,P.rechts+6.5],[P.kreisel-3,P.kreiselende+3],[P.stopp-4,P.nachstopp+6]],luecke=(a,b)=>ohne.some(q=>b>q[0]&&a<q[1]);
  for(let s=-90;s<P.stopp-14;s+=6)if(!luecke(s-1.5,s+1.5)&&Math.abs(s-P.streifen)>9)viele('strich',flach,weiss,s,ACHSE,.031,.13,1,3);
  // Trottoir in den Dörfern, mit Lücken bei Nebenstrassen und Parkfeldern
- const BUCHT=[P.start,P.wechsel,P.ziel];const gehweg=(von,bis)=>{const St=[[von,bis]];const cut=(L,a,b)=>L.flatMap(([p,q])=>b<=p||a>=q?[[p,q]]:[[p,a],[b,q]].filter(v=>v[1]-v[0]>.4));let re=St,li=St;for(const q of ohne){re=cut(re,...q);li=cut(li,...q);}for(const b of BUCHT)re=cut(re,b-11,b+11);for(const [a,b] of re){band(RAND,RAND+.16,.13,.13,stein,a,b);band(RAND+.16,4.3,.13,.13,platten,a,b);band(RAND-.01,RAND,.02,.13,stein,a,b);}for(const [a,b] of li){band(LINKS-.16,LINKS,.13,.13,stein,a,b);band(LINKS-2.4,LINKS-.16,.13,.13,platten,a,b);band(LINKS,LINKS+.01,.13,.02,stein,a,b);}};
- gehweg(-90,262);gehweg(P.kreisel-80,E+50);for(const b of BUCHT){band(RAND,4.2,.02,.02,b===P.ziel?pflaster:asphalt,b-11,b+11);band(4.2,5.6,.13,.13,platten,b-11,b+11);for(const q of [-3.4,3.4])viele('feld',flach,weiss,b+q,3.0,.032,2.2,1,.12);viele('feld',flach,weiss,b,4.08,.032,.12,1,6.9);for(let i=-3;i<3;i++)viele('feld',flach,weiss,b+i*1.15+.55,RAND+.02,.032,.10,1,.6);}
+ const BUCHT=[P.start,P.wechsel,P.ziel],BE=b=>b===P.wechsel?18.6:b===P.ziel?13.6:11;const gehweg=(von,bis)=>{const St=[[von,bis]];const cut=(L,a,b)=>L.flatMap(([p,q])=>b<=p||a>=q?[[p,q]]:[[p,a],[b,q]].filter(v=>v[1]-v[0]>.4));let re=St,li=St;for(const q of ohne){re=cut(re,...q);li=cut(li,...q);}for(const b of BUCHT)re=cut(re,b-11,b+BE(b));for(const [a,b] of re){band(RAND,RAND+.16,.13,.13,stein,a,b);band(RAND+.16,4.3,.13,.13,platten,a,b);band(RAND-.01,RAND,.02,.13,stein,a,b);}for(const [a,b] of li){band(LINKS-.16,LINKS,.13,.13,stein,a,b);band(LINKS-2.4,LINKS-.16,.13,.13,platten,a,b);band(LINKS,LINKS+.01,.13,.02,stein,a,b);}};
+ gehweg(-90,262);gehweg(P.kreisel-80,E+50);for(const b of BUCHT){band(RAND,4.2,.02,.02,b===P.ziel?pflaster:asphalt,b-11,b+BE(b));band(4.2,5.6,.13,.13,platten,b-11,b+BE(b));if(b===P.wechsel){for(const q of [11.1,17.9])viele('feld',flach,weiss,b+q,3.0,.032,2.2,1,.12);viele('feld',flach,weiss,b+14.5,4.08,.032,.12,1,6.9);}for(const q of [-3.4,3.4])viele('feld',flach,weiss,b+q,3.0,.032,2.2,1,.12);viele('feld',flach,weiss,b,4.08,.032,.12,1,6.9);for(let i=-3;i<3;i++)viele('feld',flach,weiss,b+i*1.15+.55,RAND+.02,.032,.10,1,.6);}
  for(let s=264;s<P.kreisel-80;s+=1)for(const d of [RAND-.18,LINKS+.18])viele('randstrich',flach,weiss,s+.5,d,.03,.11,1,1.02);
  for(let s=280;s<P.kreisel-90;s+=25)for(const d of [RAND+.9,LINKS-.9]){viele('pfahl',K,weiss,s,d,.45,.12,.9,.1);viele('pfahls',K,std('#23262c'),s,d,.78,.125,.16,.105);}
  // Linien am Boden: Wartelinie, Stopp, Fussgängerstreifen in Gelb wie in der Schweiz

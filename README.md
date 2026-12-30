@@ -19,7 +19,11 @@ Lernfahrt von Sitterdorf nach Bischofszell in Papis Cabrio. Mami bremst ohne Ped
 
 ## Stand und nächste Schritte
 
-Stand 28.12.2026: Version 0.1.0 ist ein spielbares Muster. Roli: «wir arbeiten später dran weiter».
+Stand 28.12.2026: Version 0.1.1 ist ein spielbares Muster. Roli: «wir arbeiten später dran weiter».
+
+**0.1.1 (30.12.2026), nach Rolis Probefahrt:** Fahrschulauto steht weiter vorne und man fährt darum herum statt hindurch. Stopp zählt ab 15 m vor der Linie, am Streifen ist frei, sobald Trudi am Auto vorbei ist. Die Auswertung nennt den Grund für jedes Kreuz. Beim zweiten Spiel wird der Stopp wieder richtig geprüft.
+
+Öffentliche Vorschau: https://rolgei.github.io/levisfahrschule/
 
 - [ ] **Levis Ja und ein Foto von ihm**, dann bekommt der Fahrlehrer sein Gesicht. Bis dahin ist die Figur erfunden
 - [ ] Roli testet auf dem Handy: Lenken, Bremsen, Schwierigkeit
